@@ -2,11 +2,11 @@ Django==6.1.3
 Pillow==13.0.0
 phonenumbers==9.0.44
 django-phonenumber-field==9.0.0
-babel==2.18.0
+babel==2.19.0
 setuptools==84.2.1
 requests~=2.34.2
 python-dotenv==1.2.4
 colorama~=0.4.6
 django-q2==1.11.1
 icalendar~=7.3.2
-django-recurrence==1.15
+django-recurrence==1.15.1
