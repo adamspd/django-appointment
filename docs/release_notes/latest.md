@@ -23,10 +23,10 @@ fixes the booking calendar graying out the wrong days in browsers west of UTC. I
   web request. A listener can keep values such as the campaign in the new `booking_context` field. Only the keys
   listed in the new `APPOINTMENT_BOOKING_CONTEXT_KEYS` setting can be stored (none by default). See
   [Keeping booking context](../booking-context.md).
-- **Persian.** A Persian (`fa`) translation, which still needs a review by a native speaker. In Persian, pages and
-  emails show dates in the Jalali (Solar Hijri) calendar with Persian digits, and the booking and staff calendars show
-  Jalali months. The day off, unavailability and working hours forms get Jalali date lists and Persian digits instead
-  of the browser's pickers. Dates are still stored as Gregorian dates.
+- **Persian.** A Persian (`fa`) translation, made with the help of AI. A review by someone who speaks Farsi would be
+  most welcome. In Persian, pages and emails show dates in the Jalali (Solar Hijri) calendar with Persian digits, and
+  the booking and staff calendars show Jalali months. The day off, unavailability and working hours forms get Jalali
+  date lists and Persian digits instead of the browser's pickers. Dates are still stored as Gregorian dates.
 - **Right-to-left languages.** In Arabic, Hebrew and Persian, the package's pages and emails are written right to left.
 - **Larger prices.** A service's price and down payment, and an appointment's amount to pay, now go up to
   9,999,999,999.99. Before, the price stopped at 999,999.99 and the down payment at 9,999.99.

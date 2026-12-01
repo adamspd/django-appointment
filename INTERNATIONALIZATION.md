@@ -12,12 +12,16 @@ Django-Appointment currently ships UI translations for:
 | French               | `fr`    | Maintained by the project                                             |
 | Spanish              | `es`    | Contributed by @alexandermamaniy, **not actively maintained**         |
 | Brazilian Portuguese | `pt-br` | Contributed by @FelipeCarvalhoS                                       |
-| Persian              | `fa`    | Added by the project, **needs a review by a native speaker**          |
+| Persian              | `fa`    | Made with the help of AI, **needs a review by a native speaker**      |
 
 > **Spanish needs a maintainer.** The Spanish catalogue was contributed by @alexandermamaniy and is not kept up to
 > date as the package changes, so newer strings may still show in English. It is shipped because a mostly-translated
 > UI beats none at all. If you speak Spanish and would like to take it over, that would be very welcome — see
 > [Contributing Translations](#contributing-translations) below, and please do open a PR.
+
+> **Persian needs a native speaker.** The Persian catalogue was made with the help of AI and has not been checked by
+> someone who speaks Farsi yet. If you do, a review would be most welcome: open an issue or a PR with your fixes, even
+> small ones.
 
 ## Quick Setup
 

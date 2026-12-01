@@ -313,7 +313,7 @@ Django-Appointment is translated and shows dates in the client's language.
 - French (fr), maintained by the project
 - Spanish (es), contributed by @alexandermamaniy (new maintainers welcome!)
 - Brazilian Portuguese (pt-br), contributed by @FelipeCarvalhoS
-- Persian (fa), with the Jalali calendar (a review by a native speaker is welcome!)
+- Persian (fa), with the Jalali calendar, made with the help of AI (a review by someone who speaks Farsi is most welcome!)
 
 **What you get:**
 - 🗣️ The interface translated into 5 languages (more are welcome!)
