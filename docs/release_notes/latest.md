@@ -40,6 +40,7 @@ fixes the booking calendar graying out the wrong days in browsers west of UTC. I
   calendar, and shades the region's weekend instead of always Saturday and Sunday.
 - **The base page's `lang`** follows the current language instead of always being `en`.
 - Brazilian Portuguese, added in an earlier version, is now listed in the README and the internationalization guide.
+- `django-phonenumber-field` 9.x is now allowed (it needs Django 5.2 or later; 8.x still works on Django 4.2).
 
 ## Bug Fixes 🐛
 
