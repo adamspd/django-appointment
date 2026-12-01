@@ -12,12 +12,16 @@ Django-Appointment currently ships UI translations for:
 | French               | `fr`    | Maintained by the project                                             |
 | Spanish              | `es`    | Contributed by @alexandermamaniy, **not actively maintained**         |
 | Brazilian Portuguese | `pt-br` | Contributed by @FelipeCarvalhoS                                       |
-| Persian              | `fa`    | Added by the project, **needs a review by a native speaker**          |
+| Persian              | `fa`    | Made with the help of AI, **needs a review by a native speaker**      |
 
 > **Spanish needs a maintainer.** The Spanish catalogue was contributed by @alexandermamaniy and is not kept up to
 > date as the package changes, so newer strings may still show in English. It is shipped because a mostly-translated
 > UI beats none at all. If you speak Spanish and would like to take it over, that would be very welcome — see
 > [Contributing Translations](#contributing-translations) below, and please do open a PR.
+
+> **Persian needs a native speaker.** The Persian catalogue was made with the help of AI and has not been checked by
+> someone who speaks Farsi yet. If you do, a review would be most welcome: open an issue or a PR with your fixes, even
+> small ones.
 
 ## Quick Setup
 
@@ -214,7 +218,16 @@ For translating service names, descriptions, and other database content, you can
 
 ### Right-to-Left (RTL) Languages
 
-Django-Appointment includes basic RTL support for languages like Arabic and Hebrew. The date formats are properly configured for RTL display.
+In right-to-left languages (Arabic, Hebrew, Persian), the package's pages and emails set `dir="rtl"`, so the layout
+is mirrored. If you override `base_templates/base.html` or `email_sender/base_email.html`, keep the `lang` and `dir`
+attributes from the package's version.
+
+### Jalali Calendar
+
+In Persian, pages and emails show dates in the Jalali (Solar Hijri) calendar with Persian digits, and the booking and
+staff calendars show Jalali months. The browser's date and time inputs only know the Gregorian calendar, so the day
+off, unavailability and working hours forms use day, month and year lists instead. Dates are still stored and sent as
+Gregorian dates (`YYYY-MM-DD`), so nothing changes for other languages or in the database.
 
 ### Pluralization
 
