@@ -40,8 +40,18 @@ new script used by the booking and staff calendars. The supported Python and Dja
       want the client's own time on the booking page.
     - `base_templates/base.html` and `email_sender/base_email.html`: set `lang` and `dir` from the current language,
       so right-to-left languages are mirrored.
+    - `administration/user_profile.html`: loop over `day.ranges` to show each of a day's working hours. **An old
+      override still shows only the first working hours of each day**, so staff can't see, edit or delete the others
+      there.
+    - `administration/manage_working_hours.html`: when adding, the day chips are checkboxes (`multiple_days`), so
+      several days can be picked at once, and days that already have hours are marked. An old override still works,
+      one day at a time.
     - `administration/manage_day_off.html`, `manage_unavailability.html` and `manage_working_hours.html`: load
       `js/local_calendar.js` and call `localDateTimeInputs(document.documentElement.lang)` if you use Persian.
+    - `appointment/default_thank_you.html` and the `reminder_email` and `reschedule_email` emails (`.html` and
+      `.txt`): add the "Your time" row from `client_time` to show the client's own time. These, and
+      `admin_new_appointment_email`, also write dates and times with the new `local_date`, `long_date` and
+      `local_time` filters. Without them, an old override keeps one fixed date format for every language.
 
 5. **Optional:** keep values from the moment a client books, such as the campaign. List the keys a listener of the new
    `appointment_request_created` signal may store (none by default):
