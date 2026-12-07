@@ -1,5 +1,5 @@
 Pillow==13.0.0
-phonenumbers==9.0.44
+phonenumbers==9.0.45
 django-phonenumber-field==9.0.0
 babel==2.19.0
 setuptools==84.2.1
