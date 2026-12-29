@@ -5,7 +5,7 @@ django-phonenumber-field==9.1.0
 babel==2.19.0
 setuptools==84.2.1
 requests~=2.34.2
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 colorama~=0.4.6
 django-q2==1.11.1
 icalendar~=7.3.3
